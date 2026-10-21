@@ -20,7 +20,7 @@ if (WIN32)
       gamma-w32gdi.cpp
       )
 
-elseif(LINUX OR __BSD__ OR CMAKE_SYSTEM_NAME STREQUAL "SunOS")
+elseif((LINUX OR __BSD__ OR CMAKE_SYSTEM_NAME STREQUAL "SunOS") AND (${HAS_X11}))
 
    list(APPEND library_source
       gamma-randr.cpp

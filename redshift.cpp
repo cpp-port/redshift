@@ -16,7 +16,7 @@
 #include "gamma-w32gdi.h"
 
 
-#elif defined(LINUX) || defined(FREEBSD) || defined(OPENBSD) || defined(__SUNOS__)
+#elif (defined(LINUX) || defined(FREEBSD) || defined(OPENBSD) || defined(__SUNOS__)) && (defined(HAS_X11))
 
 
 #include "redshift/gamma-randr.h"
